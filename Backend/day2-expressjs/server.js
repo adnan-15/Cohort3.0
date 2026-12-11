@@ -13,7 +13,7 @@
 
 
 const express = require("express")
-const app = express(); //obj=> to use express functionality
+const app = express(); //obj=> to use express functionality methods like get post use
 
 //middleware for accepting data from frontend //use is use for middleware 
 app.use(express.json()); 
